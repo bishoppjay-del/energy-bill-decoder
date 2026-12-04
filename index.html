@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Energy Bill Decoder — free AU plan comparison calculator | Andwat Co</title>
+  <meta name="description" content="Free Australian energy calculator: enter usage, daily supply and rates to estimate annual cost and compare two plans. Printable. General information only, not energy advice. By Andwat Co.">
+  <meta name="author" content="Jay Andrews, Andwat Co">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Energy Bill Decoder">
+  <meta property="og:title" content="Energy Bill Decoder — free AU plan comparison calculator">
+  <meta property="og:description" content="Enter usage, daily supply and rates to estimate annual cost and compare two plans. Printable. General information only.">
+  <meta property="og:image" content="img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_AU">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/icon-512.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="index.html">
+      <span class="mark" aria-hidden="true">EB</span>
+      <span class="wordmark-text">Energy Bill Decoder</span>
+    </a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="#calculator">Calculator</a>
+      <a href="#official">Official tools</a>
+      <a href="#disclaimer">Disclaimer</a>
+      <a class="btn btn-sm btn-buy" href="https://payhip.com/b/NkO9s" data-buy-url="https://payhip.com/b/NkO9s">Get the pack — A$15</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">Free tool for Australian households</p>
+      <h1>Compare two energy plans with your own numbers</h1>
+      <p class="lede">Enter usage, the daily supply charge and the rates from your bill or from an official comparison. The calculator estimates annual cost and the difference between two plans. It does not fetch live retailer rates.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#calculator">Start the calculator</a>
+        <a class="btn btn-ghost light" href="https://payhip.com/b/NkO9s" data-buy-url="https://payhip.com/b/NkO9s">Get the letter pack — A$15</a>
+      </div>
+      <ul class="pill-row">
+        <li class="pill">No account, no trackers</li>
+        <li class="pill">Works offline once loaded</li>
+        <li class="pill">Printable comparison</li>
+        <li class="pill">General information, not energy advice</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="calculator">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Annual cost calculator</h2>
+        <p class="muted">Use cents per kilowatt-hour and dollars per day, as most Australian bills show them. If a time-of-use window does not apply, leave it at 0. For a quarterly bill, enter the quarter’s usage and 91 or 92 days — the tool annualises the usage.</p>
+      </div>
+
+      <form id="calc-form" novalidate>
+        <fieldset class="span-3">
+          <legend>Your usage</legend>
+          <div class="calc-grid">
+            <div>
+              <label for="days">Usage period (days)</label>
+              <input id="days" name="days" type="number" min="1" max="400" step="1" value="365" required>
+              <p class="help">365 for a year; 91 or 92 for a typical quarter.</p>
+            </div>
+            <div>
+              <label for="uPeak">Peak usage (kWh)</label>
+              <input id="uPeak" name="uPeak" type="number" min="0" step="0.01" value="0">
+            </div>
+            <div>
+              <label for="uOff">Off-peak usage (kWh)</label>
+              <input id="uOff" name="uOff" type="number" min="0" step="0.01" value="0">
+            </div>
+            <div>
+              <label for="uSh">Shoulder usage (kWh)</label>
+              <input id="uSh" name="uSh" type="number" min="0" step="0.01" value="0">
+            </div>
+            <div>
+              <label for="uCl">Controlled-load usage (kWh)</label>
+              <input id="uCl" name="uCl" type="number" min="0" step="0.01" value="0">
+            </div>
+            <div>
+              <label for="uExp">Solar export (kWh)</label>
+              <input id="uExp" name="uExp" type="number" min="0" step="0.01" value="0">
+            </div>
+          </div>
+          <label class="check"><input id="gstIncluded" name="gstIncluded" type="checkbox" checked> The rates I type already include GST</label>
+          <p class="help">Leave this ticked if the bill or comparison already shows GST-inclusive rates. Untick only if you have ex-GST rates — the calculator will then add 10% GST on usage and supply (not on solar feed-in).</p>
+        </fieldset>
+
+        <div class="calc-grid">
+          <fieldset>
+            <legend>Plan A</legend>
+            <label for="aName">Plan name</label>
+            <input id="aName" name="aName" type="text" value="Current plan" maxlength="80">
+            <label for="aPeakRate">Peak rate (c/kWh)</label>
+            <input id="aPeakRate" type="number" min="0" step="0.001" value="0">
+            <label for="aOffRate">Off-peak rate (c/kWh)</label>
+            <input id="aOffRate" type="number" min="0" step="0.001" value="0">
+            <label for="aShRate">Shoulder rate (c/kWh)</label>
+            <input id="aShRate" type="number" min="0" step="0.001" value="0">
+            <label for="aClRate">Controlled-load rate (c/kWh)</label>
+            <input id="aClRate" type="number" min="0" step="0.001" value="0">
+            <label for="aSupply">Daily supply ($/day)</label>
+            <input id="aSupply" type="number" min="0" step="0.0001" value="0">
+            <label for="aClSupply">Controlled-load daily supply ($/day)</label>
+            <input id="aClSupply" type="number" min="0" step="0.0001" value="0">
+            <label for="aFit">Solar feed-in (c/kWh credit)</label>
+            <input id="aFit" type="number" min="0" step="0.001" value="0">
+          </fieldset>
+          <fieldset>
+            <legend>Plan B</legend>
+            <label for="bName">Plan name</label>
+            <input id="bName" name="bName" type="text" value="Comparison plan" maxlength="80">
+            <label for="bPeakRate">Peak rate (c/kWh)</label>
+            <input id="bPeakRate" type="number" min="0" step="0.001" value="0">
+            <label for="bOffRate">Off-peak rate (c/kWh)</label>
+            <input id="bOffRate" type="number" min="0" step="0.001" value="0">
+            <label for="bShRate">Shoulder rate (c/kWh)</label>
+            <input id="bShRate" type="number" min="0" step="0.001" value="0">
+            <label for="bClRate">Controlled-load rate (c/kWh)</label>
+            <input id="bClRate" type="number" min="0" step="0.001" value="0">
+            <label for="bSupply">Daily supply ($/day)</label>
+            <input id="bSupply" type="number" min="0" step="0.0001" value="0">
+            <label for="bClSupply">Controlled-load daily supply ($/day)</label>
+            <input id="bClSupply" type="number" min="0" step="0.0001" value="0">
+            <label for="bFit">Solar feed-in (c/kWh credit)</label>
+            <input id="bFit" type="number" min="0" step="0.001" value="0">
+          </fieldset>
+          <div class="card">
+            <h3>How the annual cost is worked out</h3>
+            <p>Usage charges = annualised kWh × the matching rate (c/kWh), divided by 100.</p>
+            <p>Supply charges = (daily supply + controlled-load daily supply) × 365.</p>
+            <p>Minus solar feed-in credit, plus GST only if you said the rates exclude it.</p>
+            <p class="muted">This ignores demand charges, memberships, late fees and plan conditions. Confirm any switch on the official government comparison site.</p>
+          </div>
+        </div>
+
+        <p id="calc-error" class="flag" role="alert" style="display:none"></p>
+        <div class="actions">
+          <button class="btn btn-primary" type="submit">Calculate annual cost</button>
+          <button class="btn btn-ghost" type="button" id="print-btn">Print comparison</button>
+          <button class="btn btn-ghost" type="reset" id="reset-btn">Clear results</button>
+        </div>
+      </form>
+
+      <div id="results" class="results" hidden>
+        <h2>Estimated annual cost</h2>
+        <p id="annUsage" class="muted"></p>
+        <p class="print-only muted">Printed from the Andwat Co Energy Bill Decoder calculator. <span id="printedOn"></span>. General information only — not energy advice. Figures are only as good as the rates you typed.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th class="num" id="nameA">Plan A</th>
+              <th class="num" id="nameB">Plan B</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Usage charges</td><td class="num" id="usageA"></td><td class="num" id="usageB"></td></tr>
+            <tr><td>Supply charges</td><td class="num" id="supplyA"></td><td class="num" id="supplyB"></td></tr>
+            <tr><td>Solar feed-in credit</td><td class="num" id="creditA"></td><td class="num" id="creditB"></td></tr>
+            <tr><td>GST added by this calculator</td><td class="num" id="gstAddA"></td><td class="num" id="gstAddB"></td></tr>
+            <tr class="total-row"><td>Estimated annual cost</td><td class="num" id="totalA"></td><td class="num" id="totalB"></td></tr>
+          </tbody>
+        </table>
+        <p class="diff" id="diffText"></p>
+        <div id="flags"></div>
+        <p class="muted">This result does not guarantee savings and is not a recommendation to switch.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="official">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Use the official comparison sites</h2>
+        <p class="muted">This calculator does not replace the government tools. Copy rates from your bill or from an official result, then come back here if you want a simple two-plan print-out.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card links">
+          <h3>Compare plans</h3>
+          <p><a href="https://www.energymadeeasy.gov.au/" rel="noopener noreferrer">Energy Made Easy</a> — NSW, Queensland, South Australia, Tasmania and the ACT.</p>
+          <p><a href="https://compare.energy.vic.gov.au/" rel="noopener noreferrer">Victorian Energy Compare</a> — Victoria only.</p>
+          <p><a href="https://www.energy.gov.au/households/manage-your-energy-bills/find-best-energy-deal-you" rel="noopener noreferrer">energy.gov.au — Find the best energy deal</a> — official starting page, including Western Australia.</p>
+        </div>
+        <div class="card links">
+          <h3>Default offers and help</h3>
+          <p><a href="https://www.aer.gov.au/industry/retail/default-market-offer" rel="noopener noreferrer">Default Market Offer (AER)</a> — standing-offer cap and comparison price in NSW, SA and south-east Queensland.</p>
+          <p><a href="https://www.esc.vic.gov.au/electricity-and-gas/prices-tariffs-and-benchmarks/victorian-default-offer" rel="noopener noreferrer">Victorian Default Offer (ESC)</a>.</p>
+          <p>If a bill looks wrong, write to the retailer first. If that does not resolve it, use the energy ombudsman in your state. The A$15 pack includes letter templates and a bill tracker.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="pack">
+    <div class="wrap card">
+      <h2>Want letters and a bill tracker?</h2>
+      <p>The Energy Bill Decoder &amp; Dispute Kit (A$15) is an instant download: a PDF guide, an Excel workbook (bill tracker, two-plan comparison, meter log) and Word templates for a bill review, a hardship request, a controlled-load or supply-charge query, and an ombudsman covering note. General information only. Instant download, no support line. We do not interpret bills by email.</p>
+      <p><a class="btn btn-buy" href="https://payhip.com/b/NkO9s" data-buy-url="https://payhip.com/b/NkO9s">Get the decoder pack — A$15</a></p>
+      <p class="help">Secure checkout via Payhip. Instant download.</p>
+    </div>
+  </section>
+
+  <section class="section" id="disclaimer">
+    <div class="wrap">
+      <div class="disclaimer">
+        <h2>Disclaimer</h2>
+        <p>This page is general information and a calculator only. It is not legal, financial or energy-retail advice. It does not contain live retailer rates and it cannot tell you which plan is cheapest. Electricity and gas rules, standing-offer prices and concessions differ by state and territory, and they change. Always check the official pages linked above. Nothing on this page guarantees a lower bill, a successful dispute, or that a switch will proceed on the figures shown. Andwat Co (ABN 77 173 994 186) does not provide a support line.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Andwat Co (ABN 77 173 994 186), Brisbane. Australian English. A calculator for your own household use.</p>
+    <p class="noprint"><a href="#disclaimer">Disclaimer</a> · Instant download products, no support line.</p>
+  </div>
+</footer>
+<script src="js/calculator.js"></script>
+<script>
+  (function () {
+    var err = document.getElementById("calc-error");
+    if (!err) return;
+    var obs = new MutationObserver(function () {
+      err.style.display = err.textContent ? "block" : "none";
+    });
+    obs.observe(err, { childList: true, characterData: true, subtree: true });
+  })();
+</script>
+</body>
+</html>
